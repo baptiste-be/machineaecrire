@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pawi® — Machine à écrire 3D</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Inter:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="stage">
+      <h1>Pawi®</h1>
+      <p class="subtitle">Machine à écrire 3D interactive</p>
+
+      <section class="typewriter" aria-label="Machine à écrire Pawi">
+        <div class="carriage-wrap">
+          <div class="paper" id="paper" aria-live="polite"></div>
+          <div class="carriage" id="carriage">
+            <div class="roller"></div>
+            <div class="roller-knob left"></div>
+            <div class="roller-knob right"></div>
+          </div>
+        </div>
+
+        <div class="body">
+          <div class="brand">Pawi®</div>
+          <div class="keys" id="keys"></div>
+        </div>
+      </section>
+
+      <div class="controls">
+        <button id="spaceBtn">Espace</button>
+        <button id="backBtn">Retour</button>
+        <button id="lineBtn">Nouvelle ligne</button>
+        <button id="resetBtn">Reset</button>
+      </div>
+
+      <p class="hint">Tape au clavier ou clique sur les touches pour animer la machine.</p>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
